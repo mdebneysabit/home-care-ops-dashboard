@@ -1,0 +1,11 @@
+caregiver_id,state,visits,missed,missed_rate_pct,rank_overall,rank_in_state
+CG0309,PA,118,11,9.3,1,1
+CG0098,PA,212,18,8.5,2,2
+CG0406,PA,160,12,7.5,3,3
+CG0369,PA,160,12,7.5,3,3
+CG0240,PA,138,10,7.2,5,5
+CG0072,PA,113,8,7.1,6,6
+CG0305,PA,100,7,7.0,7,7
+CG0293,PA,119,8,6.7,8,8
+CG0297,PA,134,9,6.7,9,9
+CG0030,PA,684,45,6.6,10,10

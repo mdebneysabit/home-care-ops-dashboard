@@ -1,0 +1,9 @@
+state,day_type,completed_visits,late_pct,avg_minutes_late_when_late
+FL,Weekday,12467,7.0,45.0
+FL,Weekend,4931,15.0,45.0
+NJ,Weekday,18929,10.5,46.0
+NJ,Weekend,7572,18.2,46.0
+NY,Weekday,34336,6.9,45.0
+NY,Weekend,13776,14.0,45.0
+PA,Weekday,15025,6.9,46.0
+PA,Weekend,5954,13.8,45.0

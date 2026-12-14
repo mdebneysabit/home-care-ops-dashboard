@@ -1,0 +1,2 @@
+clients_served,caregivers_active,visits_scheduled,completion_rate_pct,missed_rate_pct,hours_delivered,late_clock_in_pct,billed_usd,collected_usd,denial_rate_pct,avg_days_to_pay
+720,460,119606,94.5,3.03,565186.0,9.8,16003034.0,12295639.0,10.2,32.1

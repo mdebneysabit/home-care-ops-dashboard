@@ -1,0 +1,6 @@
+denial_reason,denied_claims,denied_usd,share_pct
+EVV mismatch,392,1033941.0,55.1
+Missing authorization,86,209575.0,12.1
+Duplicate claim,79,193417.0,11.1
+Eligibility lapsed,78,176334.0,11.0
+Coding error,76,184281.0,10.7

@@ -1,0 +1,4 @@
+payer_type,claims,billed_usd,collected_usd,denial_rate_pct,paid_claims_collected_pct,avg_days_to_pay,pending_usd
+Medicaid,4502,9721277.0,7317885.0,11.0,99.4,34.9,1154416.0
+Private Pay,1293,3459653.0,2897224.0,6.7,99.2,11.5,276302.0
+LTC Insurance,1187,2822104.0,2080529.0,11.0,99.3,46.6,394344.0

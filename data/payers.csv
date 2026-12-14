@@ -1,0 +1,5 @@
+payer_id,payer_name,payer_type
+1,Medicaid Managed Care,Medicaid
+2,Medicaid Fee-for-Service,Medicaid
+3,Private Pay,Private Pay
+4,Long-Term Care Insurance,LTC Insurance
